@@ -10,7 +10,7 @@ authors = [
 ]
 description = "OCR for Engineering Mechanical Drawings"
 readme = "README.md"
-requires-python = ">=3.7"
+requires-python = ">=3.9,<3.12"
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",
@@ -25,5 +25,10 @@ dependencies = {file = ["requirements.txt"]}
 "Bug Tracker" = "https://github.com/javvi51/eDOCr/issues"
 
 [tool.setuptools]
-include-package-data = false
-packages = ["eDOCr"]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["eDOCr*"]
+
+[tool.setuptools.package-data]
+"eDOCr.keras_ocr_models" = ["models/*.h5", "models/*.csv", "fonts/*.ttf", "fonts/*.TTF", "backgrounds/*.jpg"]

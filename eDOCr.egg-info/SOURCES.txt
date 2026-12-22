@@ -2,6 +2,7 @@ LICENSE
 README.md
 pyproject.toml
 requirements.txt
+eDOCr/__init__.py
 eDOCr/ocr_it.py
 eDOCr.egg-info/PKG-INFO
 eDOCr.egg-info/SOURCES.txt
@@ -19,6 +20,19 @@ eDOCr/keras_ocr/recognition.py
 eDOCr/keras_ocr/tools.py
 eDOCr/keras_ocr_models/__init__.py
 eDOCr/keras_ocr_models/train_recognizer.py
+eDOCr/keras_ocr_models/backgrounds/0.jpg
+eDOCr/keras_ocr_models/fonts/SEGUISYM.TTF
+eDOCr/keras_ocr_models/fonts/Symbola.ttf
+eDOCr/keras_ocr_models/fonts/osifont.ttf
+eDOCr/keras_ocr_models/fonts/unifont_jp.ttf
+eDOCr/keras_ocr_models/models/recognizer_dimensions.csv
+eDOCr/keras_ocr_models/models/recognizer_dimensions.h5
+eDOCr/keras_ocr_models/models/recognizer_dimensions_.csv
+eDOCr/keras_ocr_models/models/recognizer_dimensions_.h5
+eDOCr/keras_ocr_models/models/recognizer_gdts.csv
+eDOCr/keras_ocr_models/models/recognizer_gdts.h5
+eDOCr/keras_ocr_models/models/recognizer_infoblock.csv
+eDOCr/keras_ocr_models/models/recognizer_infoblock.h5
 eDOCr/tools/__init__.py
 eDOCr/tools/box_tree.py
 eDOCr/tools/cluster.py
